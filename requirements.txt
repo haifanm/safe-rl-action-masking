@@ -1,0 +1,9 @@
+stable-baselines3
+sb3-contrib
+minigrid
+gymnasium
+numpy
+matplotlib
+pandas
+torch
+pygame
